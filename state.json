@@ -285,7 +285,9 @@
    "mss_t": 1796051760,
    "msg": 802,
    "created": 1796052366.5299017,
-   "entered": false
+   "entered": true,
+   "entry_msg": 805,
+   "entry_t": 1796052365.4732552
   },
   "XAUUSD-B-1130-1017c": {
    "symbol": "XAUUSD",
@@ -296,7 +298,9 @@
    "mss_t": 1796051760,
    "msg": 803,
    "created": 1796052367.0717008,
-   "entered": false
+   "entered": true,
+   "entry_msg": 806,
+   "entry_t": 1796052365.4732552
   }
  },
  "stale": {},
