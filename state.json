@@ -38,7 +38,9 @@
    "mss_t": 1796132460,
    "msg": 838,
    "created": 1796133067.4250672,
-   "entered": false
+   "entered": true,
+   "entry_msg": 839,
+   "entry_t": 1796133066.6813667
   }
  },
  "stale": {},
