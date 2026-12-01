@@ -129,7 +129,22 @@
    "mss_t": 1796135220,
    "msg": 855,
    "created": 1796135828.491883,
-   "entered": false
+   "entered": true,
+   "entry_msg": 857,
+   "entry_t": 1796135827.8030107
+  },
+  "NAS100-B-1201-0928b": {
+   "symbol": "NAS100",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 27181.25,
+   "broken": 27219.25,
+   "mss_t": 1796135220,
+   "msg": 856,
+   "created": 1796135829.0830414,
+   "entered": true,
+   "entry_msg": 858,
+   "entry_t": 1796135827.8030107
   }
  },
  "stale": {},
