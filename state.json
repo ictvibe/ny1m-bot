@@ -298,6 +298,19 @@
    "mss_t": 1796224440,
    "msg": 956,
    "created": 1796225047.9382193,
+   "entered": true,
+   "entry_msg": 958,
+   "entry_t": 1796225047.280718
+  },
+  "US30-S-1202-1015b": {
+   "symbol": "US30",
+   "side": "SELL",
+   "type": "2",
+   "hunted": 51433.0,
+   "broken": 51397.0,
+   "mss_t": 1796224440,
+   "msg": 957,
+   "created": 1796225048.5321813,
    "entered": false
   }
  },
