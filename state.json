@@ -402,7 +402,22 @@
    "mss_t": 1796227260,
    "msg": 975,
    "created": 1796227865.2977443,
-   "entered": false
+   "entered": true,
+   "entry_msg": 977,
+   "entry_t": 1796227864.7010221
+  },
+  "US30-B-1202-1102b": {
+   "symbol": "US30",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 51316.0,
+   "broken": 51340.0,
+   "mss_t": 1796227260,
+   "msg": 976,
+   "created": 1796227865.825911,
+   "entered": true,
+   "entry_msg": 978,
+   "entry_t": 1796227864.7010221
   }
  },
  "stale": {},
