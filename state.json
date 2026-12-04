@@ -232,6 +232,32 @@
    "msg": 1128,
    "created": 1796397603.8879285,
    "entered": false
+  },
+  "US30-B-1204-1011": {
+   "symbol": "US30",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 51102.0,
+   "broken": 51179.0,
+   "mss_t": 1796397000,
+   "msg": 1129,
+   "created": 1796397605.0471685,
+   "entered": true,
+   "entry_msg": 1131,
+   "entry_t": 1796397604.449503
+  },
+  "US30-B-1204-1011b": {
+   "symbol": "US30",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 51102.0,
+   "broken": 51200.0,
+   "mss_t": 1796397000,
+   "msg": 1130,
+   "created": 1796397605.6059244,
+   "entered": true,
+   "entry_msg": 1132,
+   "entry_t": 1796397604.449503
   }
  },
  "stale": {},
