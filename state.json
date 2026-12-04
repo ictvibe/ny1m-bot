@@ -231,7 +231,9 @@
    "mss_t": 1796397000,
    "msg": 1128,
    "created": 1796397603.8879285,
-   "entered": false
+   "entered": true,
+   "entry_msg": 1133,
+   "entry_t": 1796397606.3570025
   },
   "US30-B-1204-1011": {
    "symbol": "US30",
