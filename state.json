@@ -246,7 +246,22 @@
    "mss_t": 1796656140,
    "msg": 1218,
    "created": 1796656741.9801207,
-   "entered": false
+   "entered": true,
+   "entry_msg": 1220,
+   "entry_t": 1796656741.4199185
+  },
+  "NAS100-S-1207-1010b": {
+   "symbol": "NAS100",
+   "side": "SELL",
+   "type": "2",
+   "hunted": 26647.75,
+   "broken": 26574.25,
+   "mss_t": 1796656140,
+   "msg": 1219,
+   "created": 1796656742.4559748,
+   "entered": true,
+   "entry_msg": 1221,
+   "entry_t": 1796656741.4199185
   }
  },
  "stale": {},
