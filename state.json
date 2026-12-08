@@ -288,6 +288,17 @@
    "entered": true,
    "entry_msg": 1302,
    "entry_t": 1796744343.692754
+  },
+  "US30-S-1208-1030": {
+   "symbol": "US30",
+   "side": "SELL",
+   "type": "1",
+   "hunted": 50578.0,
+   "broken": 50535.0,
+   "mss_t": 1796743740,
+   "msg": 1303,
+   "created": 1796744350.7774153,
+   "entered": false
   }
  },
  "stale": {},
