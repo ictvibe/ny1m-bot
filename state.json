@@ -366,6 +366,17 @@
    "entered": true,
    "entry_msg": 1412,
    "entry_t": 1796832605.0796537
+  },
+  "US30-B-1209-1101": {
+   "symbol": "US30",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 50779.0,
+   "broken": 50802.0,
+   "mss_t": 1796832000,
+   "msg": 1413,
+   "created": 1796832633.6785095,
+   "entered": false
   }
  },
  "stale": {},
