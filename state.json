@@ -285,7 +285,22 @@
    "mss_t": 1796830500,
    "msg": 1396,
    "created": 1796831104.4657352,
-   "entered": false
+   "entered": true,
+   "entry_msg": 1398,
+   "entry_t": 1796831103.5068877
+  },
+  "SPX500-B-1209-1036b": {
+   "symbol": "SPX500",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 7255.75,
+   "broken": 7260.5,
+   "mss_t": 1796830500,
+   "msg": 1397,
+   "created": 1796831105.0662642,
+   "entered": true,
+   "entry_msg": 1399,
+   "entry_t": 1796831103.5068877
   }
  },
  "stale": {},
