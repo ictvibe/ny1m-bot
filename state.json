@@ -327,6 +327,17 @@
    "entered": true,
    "entry_msg": 1483,
    "entry_t": 1796918346.0182626
+  },
+  "XAUUSD-S-1210-1051": {
+   "symbol": "XAUUSD",
+   "side": "SELL",
+   "type": "1",
+   "hunted": 3775.0,
+   "broken": 3765.0,
+   "mss_t": 1796917800,
+   "msg": 1484,
+   "created": 1796918404.548175,
+   "entered": false
   }
  },
  "stale": {},
@@ -924,7 +935,11 @@
   73.4,
   3.4,
   73.7,
-  3.7
+  3.7,
+  74.6,
+  4.6,
+  74.6,
+  4.6
  ],
  "lag_send": []
 }
