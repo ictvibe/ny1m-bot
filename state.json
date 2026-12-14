@@ -117,6 +117,17 @@
    "msg": 1595,
    "created": 1797257286.8486753,
    "entered": false
+  },
+  "SPX500-S-1214-0859": {
+   "symbol": "SPX500",
+   "side": "SELL",
+   "type": "1",
+   "hunted": 7157.75,
+   "broken": 7155.75,
+   "mss_t": 1797256680,
+   "msg": 1596,
+   "created": 1797257288.9243023,
+   "entered": false
   }
  },
  "stale": {},
