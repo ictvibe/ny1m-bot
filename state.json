@@ -363,7 +363,9 @@
    "mss_t": 1797346500,
    "msg": 1753,
    "created": 1797347103.9694772,
-   "entered": false
+   "entered": true,
+   "entry_msg": 1756,
+   "entry_t": 1797347107.3176873
   },
   "SPX500-S-1215-0956": {
    "symbol": "SPX500",
@@ -374,7 +376,9 @@
    "mss_t": 1797346500,
    "msg": 1754,
    "created": 1797347106.8229914,
-   "entered": false
+   "entered": true,
+   "entry_msg": 1755,
+   "entry_t": 1797347106.2944329
   }
  },
  "stale": {},
