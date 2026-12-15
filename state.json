@@ -78,6 +78,17 @@
    "msg": 1697,
    "created": 1797343444.5219746,
    "entered": false
+  },
+  "SPX500-B-1215-0855b": {
+   "symbol": "SPX500",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 7091.0,
+   "broken": 7094.25,
+   "mss_t": 1797342840,
+   "msg": 1698,
+   "created": 1797343445.0915697,
+   "entered": false
   }
  },
  "stale": {},
