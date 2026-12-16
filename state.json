@@ -376,6 +376,32 @@
    "mss_t": 1797435420,
    "msg": 1865,
    "created": 1797436029.2265687,
+   "entered": true,
+   "entry_msg": 1866,
+   "entry_t": 1797436028.6615489
+  },
+  "US30-B-1216-1038": {
+   "symbol": "US30",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 48058.0,
+   "broken": 48091.0,
+   "mss_t": 1797435420,
+   "msg": 1867,
+   "created": 1797436029.9303102,
+   "entered": true,
+   "entry_msg": 1869,
+   "entry_t": 1797436029.44558
+  },
+  "US30-B-1216-1038b": {
+   "symbol": "US30",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 48059.0,
+   "broken": 48096.0,
+   "mss_t": 1797435420,
+   "msg": 1868,
+   "created": 1797436030.3276296,
    "entered": false
   }
  },
