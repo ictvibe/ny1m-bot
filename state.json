@@ -106,6 +106,19 @@
    "entered": true,
    "entry_msg": 1911,
    "entry_t": 1797516246.717934
+  },
+  "XAUUSD-B-1217-0855": {
+   "symbol": "XAUUSD",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 3691.199951171875,
+   "broken": 3693.800048828125,
+   "mss_t": 1797515640,
+   "msg": 1912,
+   "created": 1797516249.6660652,
+   "entered": true,
+   "entry_msg": 1913,
+   "entry_t": 1797516249.131982
   }
  },
  "stale": {},
