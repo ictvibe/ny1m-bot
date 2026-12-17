@@ -197,6 +197,19 @@
    "entered": true,
    "entry_msg": 1927,
    "entry_t": 1797518107.385534
+  },
+  "SPX500-S-1217-0926": {
+   "symbol": "SPX500",
+   "side": "SELL",
+   "type": "2",
+   "hunted": 7114.5,
+   "broken": 7113.0,
+   "mss_t": 1797517500,
+   "msg": 1928,
+   "created": 1797518109.7120125,
+   "entered": true,
+   "entry_msg": 1929,
+   "entry_t": 1797518108.9180794
   }
  },
  "stale": {},
