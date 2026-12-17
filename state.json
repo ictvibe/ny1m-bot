@@ -12,7 +12,22 @@
    "mss_t": 1797514440,
    "msg": 1894,
    "created": 1797515049.389098,
-   "entered": false
+   "entered": true,
+   "entry_msg": 1895,
+   "entry_t": 1797515048.8564482
+  },
+  "SPX500-S-1217-0835": {
+   "symbol": "SPX500",
+   "side": "SELL",
+   "type": "1",
+   "hunted": 7111.0,
+   "broken": 7108.25,
+   "mss_t": 1797514440,
+   "msg": 1896,
+   "created": 1797515049.974369,
+   "entered": true,
+   "entry_msg": 1897,
+   "entry_t": 1797515049.5682213
   }
  },
  "stale": {},
