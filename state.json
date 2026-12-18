@@ -142,7 +142,22 @@
    "mss_t": 1797603960,
    "msg": 2008,
    "created": 1797604569.851541,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2010,
+   "entry_t": 1797604569.134157
+  },
+  "XAUUSD-S-1218-0927b": {
+   "symbol": "XAUUSD",
+   "side": "SELL",
+   "type": "2",
+   "hunted": 3661.10009765625,
+   "broken": 3657.800048828125,
+   "mss_t": 1797603960,
+   "msg": 2009,
+   "created": 1797604570.2938378,
+   "entered": true,
+   "entry_msg": 2011,
+   "entry_t": 1797604569.134157
   }
  },
  "stale": {},
