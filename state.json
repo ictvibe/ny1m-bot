@@ -233,7 +233,9 @@
    "mss_t": 1797606000,
    "msg": 2024,
    "created": 1797606606.9114902,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2027,
+   "entry_t": 1797606610.3189652
   },
   "NAS100-B-1218-1001": {
    "symbol": "NAS100",
@@ -244,7 +246,9 @@
    "mss_t": 1797606000,
    "msg": 2025,
    "created": 1797606609.8547401,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2026,
+   "entry_t": 1797606609.4000351
   }
  },
  "stale": {},
