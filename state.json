@@ -234,6 +234,17 @@
    "msg": 2024,
    "created": 1797606606.9114902,
    "entered": false
+  },
+  "NAS100-B-1218-1001": {
+   "symbol": "NAS100",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 27604.75,
+   "broken": 27648.75,
+   "mss_t": 1797606000,
+   "msg": 2025,
+   "created": 1797606609.8547401,
+   "entered": false
   }
  },
  "stale": {},
