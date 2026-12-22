@@ -467,7 +467,9 @@
    "mss_t": 1797953580,
    "msg": 2237,
    "created": 1797954188.172258,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2241,
+   "entry_t": 1797953640
   },
   "NAS100-S-1222-1035": {
    "symbol": "NAS100",
@@ -489,7 +491,9 @@
    "mss_t": 1797953640,
    "msg": 2240,
    "created": 1797954249.3427963,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2242,
+   "entry_t": 1797954248.5547945
   }
  },
  "stale": {},
