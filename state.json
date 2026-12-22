@@ -145,6 +145,17 @@
    "entered": true,
    "entry_msg": 2178,
    "entry_t": 1797949401.0995195
+  },
+  "NAS100-B-1222-0915": {
+   "symbol": "NAS100",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 27840.25,
+   "broken": 27856.75,
+   "mss_t": 1797948840,
+   "msg": 2179,
+   "created": 1797949444.9303286,
+   "entered": false
   }
  },
  "stale": {},
