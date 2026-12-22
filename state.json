@@ -479,6 +479,17 @@
    "msg": 2239,
    "created": 1797954245.2476616,
    "entered": false
+  },
+  "XAUUSD-S-1222-1035": {
+   "symbol": "XAUUSD",
+   "side": "SELL",
+   "type": "1",
+   "hunted": 3629.10009765625,
+   "broken": 3626.5,
+   "mss_t": 1797953640,
+   "msg": 2240,
+   "created": 1797954249.3427963,
+   "entered": false
   }
  },
  "stale": {},
