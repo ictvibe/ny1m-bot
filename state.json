@@ -298,7 +298,9 @@
    "mss_t": 1798040100,
    "msg": 2329,
    "created": 1798040710.304303,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2332,
+   "entry_t": 1798040160
   },
   "NAS100-S-1223-1037": {
    "symbol": "NAS100",
