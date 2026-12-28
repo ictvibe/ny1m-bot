@@ -324,7 +324,22 @@
    "mss_t": 1798473300,
    "msg": 2496,
    "created": 1798473904.468659,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2497,
+   "entry_t": 1798473903.778135
+  },
+  "NAS100-S-1228-1056": {
+   "symbol": "NAS100",
+   "side": "SELL",
+   "type": "1",
+   "hunted": 28043.5,
+   "broken": 28029.0,
+   "mss_t": 1798473300,
+   "msg": 2498,
+   "created": 1798473905.4925232,
+   "entered": true,
+   "entry_msg": 2499,
+   "entry_t": 1798473904.977198
   }
  },
  "stale": {},
