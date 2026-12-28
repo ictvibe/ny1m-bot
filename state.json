@@ -25,7 +25,22 @@
    "mss_t": 1798465320,
    "msg": 2441,
    "created": 1798465926.773845,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2442,
+   "entry_t": 1798465926.2487159
+  },
+  "US30-B-1228-0843": {
+   "symbol": "US30",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 50684.0,
+   "broken": 50698.0,
+   "mss_t": 1798465320,
+   "msg": 2443,
+   "created": 1798465927.9678264,
+   "entered": true,
+   "entry_msg": 2444,
+   "entry_t": 1798465927.2628162
   }
  },
  "stale": {},
