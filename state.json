@@ -236,6 +236,28 @@
    "entered": true,
    "entry_msg": 2624,
    "entry_t": 1798644664.328494
+  },
+  "NAS100-B-1230-1022": {
+   "symbol": "NAS100",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 28066.25,
+   "broken": 28089.25,
+   "mss_t": 1798644060,
+   "msg": 2626,
+   "created": 1798644692.634842,
+   "entered": false
+  },
+  "NAS100-B-1230-1022b": {
+   "symbol": "NAS100",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 28063.25,
+   "broken": 28094.75,
+   "mss_t": 1798644060,
+   "msg": 2627,
+   "created": 1798644693.1897125,
+   "entered": false
   }
  },
  "stale": {},
