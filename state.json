@@ -2,8 +2,39 @@
  "day": "2027-01-01",
  "start_sent": true,
  "end_sent": false,
- "zones": {},
+ "zones": {
+  "XAUUSD-B-0101-0847": {
+   "symbol": "XAUUSD",
+   "side": "BUY",
+   "type": "1",
+   "hunted": 3575.84992,
+   "broken": 3576.05315,
+   "mss_t": 1798811160,
+   "msg": 2679,
+   "created": 1798811267.8629847,
+   "entered": false
+  }
+ },
  "stale": {},
- "lag_data": [],
- "lag_send": []
+ "lag_data": [
+  83.0,
+  79.6,
+  82.3,
+  80.8,
+  101.7,
+  81.9,
+  84.4,
+  82.7,
+  85.2,
+  83.7,
+  82.1,
+  80.6,
+  83.1,
+  81.5,
+  102.4,
+  82.6
+ ],
+ "lag_send": [
+  47.9
+ ]
 }
