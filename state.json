@@ -25,7 +25,9 @@
    "mss_t": 1798811160,
    "msg": 2680,
    "created": 1798811268.4384224,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2684,
+   "entry_t": 1798811305.207554
   },
   "XAUUSD-B-0101-0847c": {
    "symbol": "XAUUSD",
@@ -36,7 +38,9 @@
    "mss_t": 1798811160,
    "msg": 2681,
    "created": 1798811269.0721495,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2685,
+   "entry_t": 1798811305.207554
   },
   "XAUUSD-B-0101-0847d": {
    "symbol": "XAUUSD",
@@ -47,7 +51,9 @@
    "mss_t": 1798811160,
    "msg": 2682,
    "created": 1798811269.6391928,
-   "entered": false
+   "entered": true,
+   "entry_msg": 2686,
+   "entry_t": 1798811305.207554
   }
  },
  "stale": {},
