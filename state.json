@@ -35,6 +35,17 @@
    "msg": 2681,
    "created": 1798811269.0721495,
    "entered": false
+  },
+  "XAUUSD-B-0101-0847d": {
+   "symbol": "XAUUSD",
+   "side": "BUY",
+   "type": "2",
+   "hunted": 3575.84655,
+   "broken": 3576.06978,
+   "mss_t": 1798811160,
+   "msg": 2682,
+   "created": 1798811269.6391928,
+   "entered": false
   }
  },
  "stale": {},
@@ -59,6 +70,7 @@
  "lag_send": [
   47.9,
   48.4,
-  49.1
+  49.1,
+  49.6
  ]
 }
